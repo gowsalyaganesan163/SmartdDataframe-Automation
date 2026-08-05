@@ -1,0 +1,74 @@
+============================================================
+SMART DATA INTEGRATION REPORT
+============================================================
+
+Generated On : 2026-08-04 20:09:16.628734
+
+FINAL DATASET INFORMATION
+------------------------------------------------------------
+Rows               : 20
+Columns            : 9
+
+COLUMN NAMES
+------------------------------------------------------------
+DepartmentID
+EmployeeID
+Name
+Salary
+City
+Age
+DepartmentName
+Manager
+Location
+
+DATA TYPES
+------------------------------------------------------------
+DepartmentID       object
+EmployeeID         object
+Name               object
+Salary            float64
+City               object
+Age                 int64
+DepartmentName     object
+Manager            object
+Location           object
+dtype: object
+
+MISSING VALUES
+------------------------------------------------------------
+DepartmentID      0
+EmployeeID        0
+Name              0
+Salary            1
+City              0
+Age               0
+DepartmentName    0
+Manager           0
+Location          0
+dtype: int64
+
+DUPLICATE ROWS
+------------------------------------------------------------
+0
+
+FIRST 5 ROWS
+------------------------------------------------------------
+  DepartmentID EmployeeID     Name   Salary        City  Age          DepartmentName Manager    Location
+0          D01       E101    Alice  50000.0     Chennai   25         Human Resources    John     Chennai
+1          D02       E102      Bob  60000.0  Coimbatore   28  Information Technology   Smith  Coimbatore
+2          D03       E103  Charlie  55000.0       Erode   30                 Finance   David       Erode
+3          D01       E104    David  52000.0       Salem   27         Human Resources    John     Chennai
+4          D04       E105      Eva  65000.0     Madurai   31               Marketing   Sarah     Madurai
+
+LAST 5 ROWS
+------------------------------------------------------------
+   DepartmentID EmployeeID    Name   Salary        City  Age          DepartmentName Manager    Location
+15          D02       E116   Peter  59000.0       Salem   27  Information Technology   Smith  Coimbatore
+16          D03       E117   Queen  61000.0     Chennai   31                 Finance   David       Erode
+17          D04       E118    Ryan  68000.0     Madurai   29               Marketing   Sarah     Madurai
+18          D05       E119  Sophia  73000.0       Erode   32                   Sales   Kevin       Salem
+19          D02       E120     Tom  60000.0  Coimbatore   28  Information Technology   Smith  Coimbatore
+
+============================================================
+REPORT GENERATED SUCCESSFULLY
+============================================================

@@ -1,0 +1,21 @@
+EmployeeID,Name,DepartmentID,Salary,City,Age,DepartmentName,Manager,Location
+E101,Alice,D01,50000.0,Chennai,25,Human Resources,John,Chennai
+E102,Bob,D02,60000.0,Coimbatore,28,Information Technology,Smith,Coimbatore
+E103,Charlie,D03,55000.0,Erode,30,Finance,David,Erode
+E104,David,D01,52000.0,Salem,27,Human Resources,John,Chennai
+E105,Eva,D04,65000.0,Madurai,31,Marketing,Sarah,Madurai
+E106,Frank,D02,58000.0,Trichy,29,Information Technology,Smith,Coimbatore
+E107,Grace,D03,62000.0,Chennai,26,Finance,David,Erode
+E108,Henry,D01,54000.0,Erode,32,Human Resources,John,Chennai
+E109,Ivy,D04,70000.0,Coimbatore,35,Marketing,Sarah,Madurai
+E110,Jack,D05,72000.0,Salem,34,Sales,Kevin,Salem
+E111,Karen,D02,61000.0,Chennai,29,Information Technology,Smith,Coimbatore
+E112,Leo,D03,56000.0,Madurai,28,Finance,David,Erode
+E113,Mia,D04,,Erode,30,Marketing,Sarah,Madurai
+E114,Nathan,D01,53000.0,Trichy,26,Human Resources,John,Chennai
+E115,Olivia,D05,75000.0,Coimbatore,33,Sales,Kevin,Salem
+E116,Peter,D02,59000.0,Salem,27,Information Technology,Smith,Coimbatore
+E117,Queen,D03,61000.0,Chennai,31,Finance,David,Erode
+E118,Ryan,D04,68000.0,Madurai,29,Marketing,Sarah,Madurai
+E119,Sophia,D05,73000.0,Erode,32,Sales,Kevin,Salem
+E120,Tom,D02,60000.0,Coimbatore,28,Information Technology,Smith,Coimbatore
